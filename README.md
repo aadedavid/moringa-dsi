@@ -35,7 +35,7 @@ O progresso fica em `moringa.sav`, na raiz do cartão.
 2. No console, copie para o cartão de memória e abra pelo cartucho ou pelo TWiLight Menu++. No computador, abra no emulador melonDS.
 3. Deu problema? Conte em [Issues](https://github.com/aadedavid/moringa-dsi/issues), com o modelo do console e uma foto da tela.
 
-As telas e o vídeo foram gravados em emulador, sem som.
+As telas e o vídeo foram gravados em emulador. O vídeo tem som.
 
 ## Idioma
 O jogo está em português do Brasil. Precisa de uma versão em inglês? Fale com o desenvolvedor.
