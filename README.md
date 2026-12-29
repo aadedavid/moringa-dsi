@@ -1,51 +1,50 @@
 # Moringa
 
-Uma jarrinha de barro cru, um chicote d'água e um rio que secou. Jogo brasileiro de exploração e ação em 2D para Nintendo DS e DSi.
+**English** · [Português](README.pt-BR.md)
 
-<img src="telas/jogando.gif" alt="Moringa em funcionamento" width="256">
+A little jar of raw clay, a whip made of water and a river that ran dry. A Brazilian 2D action and exploration game for Nintendo DS and DSi, free to download.
 
-**[Baixar a versão 0.9](https://github.com/aadedavid/moringa-dsi/releases/latest)** · [Ver o vídeo](video.mp4)
+<img src="telas/jogando.gif" alt="Moringa running" width="256">
+
+**[Download version 0.9](https://github.com/aadedavid/moringa-dsi/releases/latest)** · [Watch the video](press/moringa-trailer.mp4) · [Page on aadedavid.com](https://aadedavid.com/en/games/moringa)
 
 | | | | |
 |---|---|---|---|
-| ![Tela 1](telas/tela-1.png) | ![Tela 2](telas/tela-2.png) | ![Tela 3](telas/tela-3.png) | ![Tela 4](telas/tela-4.png) |
+| ![Screenshot 1](telas/tela-1.png) | ![Screenshot 2](telas/tela-2.png) | ![Screenshot 3](telas/tela-3.png) | ![Screenshot 4](telas/tela-4.png) |
 
-A olaria guardava em potes a última água do rio. As oleiras ensinaram o forno a querer, e ele quis tudo. A Moringa é a única peça que nunca foi queimada.
+> The game is in Brazilian Portuguese. There is no English version yet. If you want one, say so in [Issues](https://github.com/aadedavid/moringa-dsi/issues).
 
-- Mapa interligado, com atalhos, segredos e salas do sertão ao forno.
-- Dois chefes: Dona Peneira e Mestre Fornalha.
-- Difícil: cair custa as contas que você juntou, e dá para voltar e buscar.
+The pottery kept the last of the river's water in its jars. The potters taught the kiln to want, and it wanted everything. Moringa is the only piece that was never fired.
 
-## Controles
-| Botão | Ação |
+- **Connected map:** shortcuts, secrets and rooms from the dry backlands to the kiln.
+- **Two bosses:** Dona Peneira and Mestre Fornalha.
+- **Hard but fair:** falling costs the beads you gathered, and you can go back for them.
+
+## Controls
+| Button | Action |
 |---|---|
-| Direcional | Andar. Para cima também interage |
-| A | Pular. Segurar pula mais alto |
-| Y | Chicote d'água. Com cima ou baixo, muda a direção |
-| B (segurar, parada) | Curar |
-| R ou L | Jorro, depois de encontrado |
-| X | Ler placa, conversar e descansar na cisterna |
-| START | Pausar. Por 2 segundos, volta ao título |
-| START + SELECT por 2 segundos | Fechar o jogo |
+| D-pad | Move. Up also interacts |
+| A | Jump. Hold to jump higher |
+| Y | Water whip. Add up or down to change direction |
+| B (hold, standing still) | Heal |
+| R or L | Water jet, once you find it |
+| X | Read signs, talk and rest at the cistern |
+| START | Pause. Hold for 2 seconds to return to the title screen |
+| START + SELECT for 2 seconds | Close the game |
 
-O progresso fica em `moringa.sav`, na raiz do cartão.
+Progress is saved in `moringa.sav`, at the root of the SD card.
 
-## Como abrir
-1. Baixe o arquivo `moringa.nds`.
-2. No console, copie para o cartão de memória e abra pelo cartucho ou pelo TWiLight Menu++. No computador, abra no emulador melonDS.
-3. Deu problema? Conte em [Issues](https://github.com/aadedavid/moringa-dsi/issues), com o modelo do console e uma foto da tela.
+## How to run it
+1. Download `moringa.nds` from the [latest release](https://github.com/aadedavid/moringa-dsi/releases/latest).
+2. On a console, copy it to the SD card and open it from a flashcard or TWiLight Menu++. On a computer, open it in the melonDS emulator.
+3. Something wrong? Tell us in [Issues](https://github.com/aadedavid/moringa-dsi/issues), with your console model and a photo of the screen.
 
-As telas e o vídeo foram gravados em emulador. O vídeo tem som.
+Screenshots and video were recorded in an emulator.
 
-## Idioma
-O jogo está em português do Brasil. Precisa de uma versão em inglês? Fale com o desenvolvedor.
+## Credits
+**@aadedavid** ([GitHub](https://github.com/aadedavid), [aadedavid.com](https://aadedavid.com)) and **@mattnozome**. Made with help from AI (Claude, by Anthropic) for code, art and text.
 
-*This game is in Brazilian Portuguese. If you need an English version, please contact the developer at [aadedavid.com](https://aadedavid.com).*
+## License
+Free to download, play and share unmodified. It may not be sold. The source code is not published. Third-party components keep their own licenses, listed in [LICENCAS-DE-TERCEIROS.txt](LICENCAS-DE-TERCEIROS.txt).
 
-## Quem fez
-**@aadedavid** ([GitHub](https://github.com/aadedavid), [aadedavid.com](https://aadedavid.com)) e **@mattnozome**. Feito com ajuda de IA (Claude, da Anthropic) no código, na arte e nos textos.
-
-## Uso
-Grátis para baixar, jogar e compartilhar sem alterações. Não pode ser vendido. O código-fonte não está publicado. Os componentes de terceiros seguem as próprias licenças, em [LICENCAS-DE-TERCEIROS.txt](LICENCAS-DE-TERCEIROS.txt).
-
-Projeto independente, feito por fãs do console. Não tem ligação com a Nintendo.
+Independent project by fans of the console. Not affiliated with, endorsed by or sponsored by Nintendo.
